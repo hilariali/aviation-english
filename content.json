@@ -1,7 +1,7 @@
 {
  "meta": {
   "version": 2,
-  "updated": "2026-11-28",
+  "updated": "2026-12-04",
   "lessons": 60,
   "phrases": 472
  },
@@ -49,8 +49,8 @@
    "topic": "Full IFR Clearance Delivery & Slot Times (CTOT)",
    "phase": "Pre-flight",
    "summary": "This reconstructed bridge lesson turns the Day 3 ATIS decode into a full IFR clearance: destination/clearance limit, SID route, initial climb level, squawk, CTOT slot time, expected start time, and amended slot…",
-   "audioURL": null,
-   "audioPageURL": null,
+   "audioURL": "https://drive.usercontent.google.com/download?id=1u52DBQOVf_2cOaGe0PQrkLrT2aeZx3gj&export=download&confirm=t",
+   "audioPageURL": "https://drive.google.com/file/d/1u52DBQOVf_2cOaGe0PQrkLrT2aeZx3gj/view",
    "icaoRefs": [
     "ICAO Doc 9432",
     "ICAO Doc 4444 (PANS-ATM)",
